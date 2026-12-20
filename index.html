@@ -109,15 +109,22 @@
       </div>
     </div>
   </footer>
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script>
+  Paddle.Initialize({
+    token: "live_44ec9fd793052f48cb0920756a4"
+  });
 
-  <script>
-    function openPaddleCheckout() {
-      // Once Paddle approves your account:
-      // 1. Uncomment the Paddle.js script in <head>
-      // 2. Initialize Paddle.Initialize({ token: 'live_YOUR_CLIENT_TOKEN' });
-      // 3. Call Paddle.Checkout.open({ items: [{ priceId: 'pri_YOUR_PRICE_ID', quantity: 1 }] });
-      alert("Checkout is being connected to Paddle. For immediate inquiries, contact jesusgomezcalero@gmail.com.");
-    }
-  </script>
+  function openPaddleCheckout() {
+    Paddle.Checkout.open({
+      items: [
+        {
+          priceId: "pri_01ma9wp2bb64y36xnjrvvgbm1m",
+          quantity: 1
+        }
+      ]
+    });
+  }
+</script>
 </body>
 </html>
